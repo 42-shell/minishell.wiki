@@ -12,11 +12,11 @@
   * Implement Builtins `echo` `cd` `pwd` `export` `unset` `env` `exit`
   
 ## 2. Overview
-  * Parser
-  * Expander
-  * Executer
-  * Builtins
-  * Library
+  * [Parser](https://github.com/42-shell/minishell/wiki/1.-Parser)
+  * [Expander](https://github.com/42-shell/minishell/wiki/2.-Expander)
+  * [Executer](https://github.com/42-shell/minishell/wiki/3.-Executer)
+  * [Builtins](https://github.com/42-shell/minishell/wiki/4.-Builtins)
+  * [Module](https://github.com/42-shell/minishell/wiki/5.-Module)
 
 ## 3. Reference
   * [ref - list](https://github.com/42-shell/minishell/wiki/Reference)
