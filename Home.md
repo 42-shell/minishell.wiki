@@ -19,6 +19,6 @@
   * [Module](https://github.com/42-shell/minishell/wiki/5.-Module)
 
 ## 3. Reference
-  * [Reference list](https://github.com/42-shell/minishell/wiki/Reference)
+  * [Reference List](https://github.com/42-shell/minishell/wiki/Reference)
 
   
