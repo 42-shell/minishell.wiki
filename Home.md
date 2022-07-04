@@ -1,15 +1,28 @@
-### Welcome to the [jkong](https://profile.intra.42.fr/users/jkong) and [yongmkim](https://profile.intra.42.fr/users/yongmkim)'s minishell wiki!
+# **Welcome to the minishell wiki!**
 
-# **[editing....]**
+## 1. Create by
+* [jkong](https://profile.intra.42.fr/users/jkong)
+* [yongmkim](https://profile.intra.42.fr/users/yongmkim)
 
-* Overview
+## 2. Features
+  * Not interpret `\` `;`
+  * Use [readline](https://tiswww.case.edu/php/chet/readline/rltop.html) library
+  * Redirections `>` `>>` `<` `<<`
+  * Pipe `|`
+  * Priorities `&&` `||`
+  * Wildcard `*` for the current working directory
+  * Environment variables
+  * Signal `ctrl-C` `ctrl-D` `ctrl-\`
+  * Implement Builtins `echo` `cd` `pwd` `export` `unset` `env` `exit`
+  
+## 3. Overview
   * Parser
   * Expander
   * Executer
-  * Built_in
+  * Builtins
   * Library
 
-* Referencing
-  * LALR
-  * Glob
-  * Bash
+## 4. Reference
+  * [ref - list](https://github.com/42-shell/minishell/wiki/Reference)
+
+  
